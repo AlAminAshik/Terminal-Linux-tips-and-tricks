@@ -35,3 +35,9 @@ The following codes work for almost all OS. if git is not found, download and in
 	> credentials are
 		username: AlAminAshik
 		password: <token>
+
+> Pushing local changes and pulling online changes at the same time.
+	> save uncommited local changes temporarily: `git stash`
+	> pull changes from online: `git pull`
+	> bring back uncommited changes: `git stash pop`
+	> push local changes: git add, commit, and push
